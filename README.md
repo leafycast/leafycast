@@ -8,6 +8,7 @@
 <p align="center">my name is whatever pony u see me in or any names from my kins list (which is in my carrd)</p>
 <p align="center">im 20 years old <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSfrNTf2r4Mwf4p3wIDqevn23thXi2RNsE3tto4WYqOg0DukMkLtiy1QQ&s=10"width ="5%"/> and my pronouns are he/they/it</p>
 <p align="center">im not a big huge pony town fan but idk i go back into it so yeah here i am</p>
+<p align="center">HUGE slenderverse fan mostly MLAndersen0, EverymanHYBRID and tribetwelve (I DONT SUPPORT THE CREATOR PLEASE DONT KILL ME) </p>
 <p align="center">my carrd will be in my links or here</p>
 <p align="center">https://skinnyloser.carrd.co//</p>
 <p align="center">
